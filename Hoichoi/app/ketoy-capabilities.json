@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "allowedStdlibFqNames": [],
+  "capabilities": [
+    { "id": 16384, "name": "NAVIGATE_TO", "fqName": "dev.ketoy.hoichoi.ketoyscreens.navigateTo", "kind": "SYNC", "parameterTypes": ["kotlin.String"], "returnType": "kotlin.Unit" },
+    { "id": 16385, "name": "GO_BACK", "fqName": "dev.ketoy.hoichoi.ketoyscreens.goBack", "kind": "SYNC", "parameterTypes": [], "returnType": "kotlin.Unit" },
+    { "id": 16386, "name": "TOAST", "fqName": "dev.ketoy.hoichoi.ketoyscreens.toast", "kind": "SYNC", "parameterTypes": ["kotlin.String"], "returnType": "kotlin.Unit" },
+    { "id": 16387, "name": "SEND_OTP", "fqName": "dev.ketoy.hoichoi.ketoyscreens.sendOtp", "kind": "SYNC", "parameterTypes": ["kotlin.String"], "returnType": "kotlin.Unit" },
+    { "id": 16388, "name": "LOGIN", "fqName": "dev.ketoy.hoichoi.ketoyscreens.login", "kind": "SYNC", "parameterTypes": [], "returnType": "kotlin.Unit" },
+    { "id": 16389, "name": "IS_LOGGED_IN", "fqName": "dev.ketoy.hoichoi.ketoyscreens.isLoggedIn", "kind": "SYNC", "parameterTypes": [], "returnType": "kotlin.Boolean" },
+    { "id": 16390, "name": "SUBSCRIBE", "fqName": "dev.ketoy.hoichoi.ketoyscreens.subscribe", "kind": "SYNC", "parameterTypes": ["kotlin.String"], "returnType": "kotlin.Unit" },
+    { "id": 16391, "name": "IS_SUBSCRIBED", "fqName": "dev.ketoy.hoichoi.ketoyscreens.isSubscribed", "kind": "SYNC", "parameterTypes": [], "returnType": "kotlin.Boolean" },
+
+    { "id": 16400, "name": "HOME_FEATURED", "fqName": "dev.ketoy.hoichoi.ketoyscreens.homeFeatured", "kind": "SUSPEND", "parameterTypes": [], "returnType": "kotlin.collections.List" },
+    { "id": 16405, "name": "HOME_FEATURED_LIST", "fqName": "dev.ketoy.hoichoi.ketoyscreens.homeFeaturedList", "kind": "SUSPEND", "parameterTypes": [], "returnType": "kotlin.collections.List" },
+    { "id": 16401, "name": "HOME_RAIL_TITLES", "fqName": "dev.ketoy.hoichoi.ketoyscreens.homeRailTitles", "kind": "SUSPEND", "parameterTypes": [], "returnType": "kotlin.collections.List" },
+    { "id": 16402, "name": "HOME_RAIL_IMAGES", "fqName": "dev.ketoy.hoichoi.ketoyscreens.homeRailImages", "kind": "SUSPEND", "parameterTypes": [], "returnType": "kotlin.collections.List" },
+    { "id": 16403, "name": "HOME_RAIL_ITEM_TITLES", "fqName": "dev.ketoy.hoichoi.ketoyscreens.homeRailItemTitles", "kind": "SUSPEND", "parameterTypes": [], "returnType": "kotlin.collections.List" },
+    { "id": 16404, "name": "HOME_RAIL_ITEM_IDS", "fqName": "dev.ketoy.hoichoi.ketoyscreens.homeRailItemIds", "kind": "SUSPEND", "parameterTypes": [], "returnType": "kotlin.collections.List" },
+
+    { "id": 16416, "name": "DETAIL_INFO", "fqName": "dev.ketoy.hoichoi.ketoyscreens.detailInfo", "kind": "SUSPEND", "parameterTypes": ["kotlin.String"], "returnType": "kotlin.collections.List" },
+    { "id": 16417, "name": "DETAIL_SEASONS", "fqName": "dev.ketoy.hoichoi.ketoyscreens.detailSeasons", "kind": "SUSPEND", "parameterTypes": ["kotlin.String"], "returnType": "kotlin.collections.List" },
+    { "id": 16418, "name": "DETAIL_EPISODES", "fqName": "dev.ketoy.hoichoi.ketoyscreens.detailEpisodes", "kind": "SUSPEND", "parameterTypes": ["kotlin.String", "kotlin.Int"], "returnType": "kotlin.collections.List" },
+    { "id": 16419, "name": "DETAIL_CAST", "fqName": "dev.ketoy.hoichoi.ketoyscreens.detailCast", "kind": "SUSPEND", "parameterTypes": ["kotlin.String"], "returnType": "kotlin.collections.List" },
+    { "id": 16420, "name": "DETAIL_RECOMMENDED", "fqName": "dev.ketoy.hoichoi.ketoyscreens.detailRecommended", "kind": "SUSPEND", "parameterTypes": ["kotlin.String"], "returnType": "kotlin.collections.List" },
+    { "id": 16421, "name": "OPEN_DETAILS", "fqName": "dev.ketoy.hoichoi.ketoyscreens.openDetails", "kind": "SYNC", "parameterTypes": ["kotlin.String"], "returnType": "kotlin.Unit" },
+    { "id": 16422, "name": "SELECTED_SHOW_ID", "fqName": "dev.ketoy.hoichoi.ketoyscreens.selectedShowId", "kind": "SYNC", "parameterTypes": [], "returnType": "kotlin.String" },
+
+    { "id": 16432, "name": "SEARCH_POPULAR", "fqName": "dev.ketoy.hoichoi.ketoyscreens.searchPopular", "kind": "SUSPEND", "parameterTypes": [], "returnType": "kotlin.collections.List" },
+    { "id": 16433, "name": "SEARCH_QUERY", "fqName": "dev.ketoy.hoichoi.ketoyscreens.searchQuery", "kind": "SUSPEND", "parameterTypes": ["kotlin.String"], "returnType": "kotlin.collections.List" },
+
+    { "id": 16448, "name": "UPCOMING_LIST", "fqName": "dev.ketoy.hoichoi.ketoyscreens.upcomingList", "kind": "SUSPEND", "parameterTypes": [], "returnType": "kotlin.collections.List" }
+  ]
+}
